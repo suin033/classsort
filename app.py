@@ -228,7 +228,6 @@ st.info('PDF를 업로드하고 과목과 시험범위를 선택하세요. 원�
 uploads = st.file_uploader('강의자료 PDF 선택', type=['pdf'], accept_multiple_files=True)
 demo = st.checkbox('발표용 예시 자료 사용', value=False)
 
-# 파일 이름과 파일 데이터를 리스트에 저장한다.
 files = []
 if uploads:
     for file in uploads:
